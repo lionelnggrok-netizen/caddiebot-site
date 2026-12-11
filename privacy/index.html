@@ -1,20 +1,30 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CaddieBot Privacy Policy</title>
 <style>body{font-family:system-ui,-apple-system,sans-serif;max-width:720px;margin:0 auto;padding:20px;line-height:1.55;color:#1a1a1a}h1{color:#1b5e20}h2{margin-top:1.6em;color:#2e7d32}a{color:#2e7d32}</style></head><body>
 <h1>CaddieBot Privacy Policy</h1>
-<p><strong>Last updated:</strong> November 20, 2026<br>
-<strong>App:</strong> CaddieBot (com.caddiebot.app) version 8.7.75 on Google Play<br>
+<p><strong>Last updated:</strong> December 11, 2026<br>
+<strong>App:</strong> CaddieBot (com.caddiebot.app) on Google Play<br>
 <strong>Developer:</strong> Lionel Ng<br>
 <strong>Contact:</strong> support.caddiebot@gmail.com</p>
 <h2>The short version</h2>
 <p>CaddieBot is a golf GPS and caddie app. It uses your phone's location to show where you are on the hole and how far it is to the green and hazards. <strong>Your location stays on your phone.</strong> There are no accounts, no ads, no analytics and no tracking, and we don't sell your data.</p>
+<p>The app can use the microphone to listen for the click of your club hitting the ball ("Hit sound check"). It turns sound into a loudness number on your phone. <strong>No audio is recorded, kept or sent anywhere.</strong></p>
 <p>If you buy the optional $0.99 course unlock, the app sends your Google Play purchase token to our course pack server so the purchase can be checked with Google. We store only a hash of that token, for 400 days.</p>
 <h2>What the app uses, and why</h2>
 <p><strong>Location (precise GPS).</strong> This shows which hole you're on, your distances to the green and hazards, and moves you to the next hole. It's used only while the app is open or a round is running; a notification shows while a round is active. CaddieBot never asks for background ("all the time") location, and your position is never sent to us or anyone else.</p>
-<p><strong>Motion sensors.</strong> These detect swings and putts so strokes can be counted. They're processed only on your phone.</p>
-<p><strong>Voice.</strong> Advice is spoken with your phone's text-to-speech. CaddieBot doesn't use the microphone or camera.</p>
+<p><strong>Motion sensors.</strong> The accelerometer and gyroscope detect swings and putts so strokes can be counted. They're processed only on your phone.</p>
+<p><strong>Microphone (Hit sound check, optional).</strong> Hit sound check is on by default, and the app asks for the microphone the first time you tap Start Round. You can say no, and swings are then detected from motion alone. You can turn it off any time under Settings &gt; Swings &gt; Hit sound check.</p>
+<ul>
+<li><strong>When it listens:</strong> only while you are set up ready to hit, through your swing and a moment after impact, however long that takes. It never listens on the green, while you are walking, or for putts. Calibrate Swings also listens while you record a calibration shot.</li>
+<li><strong>What happens to the sound:</strong> the app measures how loud the sound is, moment by moment, and keeps only those loudness numbers in memory for the last few seconds. It uses them to tell whether a clear hit happened at the moment of your swing. The audio itself is never stored and never sent anywhere. Speech recognition is not used, and no audio is sent to Google or anyone else.</li>
+<li><strong>What is kept:</strong> only how loud a hit was, as a number (for example in decibels), which helps tune the check to your own hits, plus that number in the round's log on your phone.</li>
+<li>Android shows its microphone indicator while the app is listening.</li>
+</ul>
+<p><strong>Camera.</strong> CaddieBot doesn't use the camera.</p>
+<p><strong>Voice.</strong> Advice is spoken with your phone's text-to-speech. The app does not listen to or understand speech.</p>
 <h2>What stays on your phone</h2>
-<p>These are kept in the app's private storage: your settings, club distances, swing setup, rounds and scorecards, a per-round log of positions for reviewing a round, and the course maps you've downloaded. Cloud backup is turned off, so none of this is copied off your phone by Android backup.</p>
-<p><strong>How long it's kept:</strong> until you delete it. To erase everything on the phone, uninstall the app, or go to Android Settings &gt; Apps &gt; CaddieBot &gt; Storage &gt; Clear storage.</p>
+<p>These are kept in the app's private storage: your settings (including the player name if you enter one), club distances, swing and putt calibration (including the hit loudness numbers above), rounds and scorecards with the position of each shot, a per-round log of positions and sensor data for reviewing a round, and the course maps you've downloaded. The store app keeps the detailed round logs of your newest 30 rounds.</p>
+<p><strong>Backup to your Google account.</strong> In the Google Play app, Android's own backup saves your rounds (with shot positions), settings and calibration to <strong>your own Google account</strong>, so they come back if you reinstall or move to a new phone. This is handled by Android under Google's terms; we never receive or see this backup. The detailed round logs, course maps and purchase state are not included. You can turn backup off in Android Settings.</p>
+<p><strong>How long it's kept:</strong> until you delete it. To erase everything on the phone, uninstall the app, or go to Android Settings &gt; Apps &gt; CaddieBot &gt; Storage &gt; Clear storage. A backup copy in your Google account is managed by Android and Google.</p>
 <h2>What leaves your phone</h2>
 <p>The app connects to the internet only for these things:</p>
 <ul>
@@ -28,8 +38,9 @@
 <h2>Your choices and rights</h2>
 <ul>
 <li>You can turn location off at any time in Android settings. The app just won't show live distances.</li>
+<li>You can refuse or turn off the microphone. Swings are still detected from motion.</li>
 <li>You can delete all on-phone app data any time, as described above.</li>
-<li>The only record we keep on our servers is the purchase-token hash described above, for up to 400 days. Email <strong>support.caddiebot@gmail.com</strong> if you want that hash deleted sooner. We cannot look up your rounds, location, swings or settings, because those never leave your phone.</li>
+<li>The only record we keep on our servers is the purchase-token hash described above, for up to 400 days. Email <strong>support.caddiebot@gmail.com</strong> if you want that hash deleted sooner. We cannot look up your rounds, location, swings or settings, because those never leave your phone (except the backup in your own Google account, described above).</li>
 </ul>
 <h2>Children</h2>
 <p>CaddieBot is meant for adult golfers and isn't directed at children under 13.</p>
